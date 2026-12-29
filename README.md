@@ -3,7 +3,7 @@
 영상을 HEVC(H.265) 10비트 등으로 인코딩하는 Windows 프로그램의 배포 저장소입니다. 실행 파일과 업데이트 정보만 올립니다. v1.4.2까지의 이름은 Stacy HEVC Studio였습니다.
 
 ## 내려받기
-[최신 버전](https://github.com/lovseung/hevc-studio-releases/releases/latest)에서 하나를 고릅니다. 기능은 같습니다.
+처음 받을 때는 [v1.4.7](https://github.com/lovseung/hevc-studio-releases/releases/tag/v1.4.7)에서 하나를 고릅니다. 기능은 같습니다. 켜면 최신 버전으로 업데이트할 수 있습니다(3MB 이하).
 
 | 파일 | 설명 |
 |---|---|
@@ -17,6 +17,6 @@
 
 ## 라이선스
 - 들어 있는 ffmpeg / ffprobe 9.0.1은 GPL v3로 배포됩니다: [ffmpeg-LICENSE.txt](ffmpeg-LICENSE.txt), 소스: https://github.com/FFmpeg/FFmpeg/commit/bf1b838f2a
-- 아이콘: [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)
+- 아이콘과 화면 디자인: [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)
 
 제작: HoDol
